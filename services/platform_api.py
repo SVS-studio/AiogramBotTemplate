@@ -48,11 +48,11 @@ async def _post(path: str, payload: dict[str, Any]) -> dict[str, Any]:
                 return data
     except aiohttp.ClientError as exc:
         raise PlatformAPIError(
-            "Could not connect to the IELTS Prep AI backend."
+            "Could not connect to the Fledge backend."
         ) from exc
     except TimeoutError as exc:
         raise PlatformAPIError(
-            "The IELTS Prep AI backend request timed out."
+            "The Fledge backend request timed out."
         ) from exc
 
 
